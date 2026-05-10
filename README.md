@@ -1,12 +1,7 @@
-### Simulation engineer. Building open-source tools for modeling and simulating dynamical systems.
+### Simulation Sofware Engineer. Building simulation, engineering and scientific computing infrastructure.
 
-Creator of [PathSim](https://pathsim.org) and [PathView](https://view.pathsim.org).
+Check out my personal website [milanrother.com](https://milanrother.com) 
 
-- Consulting for [MIT Plasma Science & Fusion Center](https://www.psfc.mit.edu/) on simulation infrastructure
-- [PathSim](https://github.com/pathsim/pathsim) adopted by [JSBSim](https://github.com/JSBSim-Team/jsbsim) for flight dynamics
-- Published in [Journal of Open Source Software](https://joss.theoj.org/)
-- Speaking at PyConDE 2026
+The PathSim ecosystem at [pathsim.org](https://pathsim.org)
 
-**Available for simulation consulting** — Simulink migration, custom simulation, digital twins, training.
-
-[milanrother.com](https://milanrother.com) · [pathsim.org](https://pathsim.org) · [view.pathsim.org](https://view.pathsim.org)
+My side project RapidPassives [rapidpassives.org](https://rapidpassives.org/)
