@@ -3,5 +3,5 @@
 Check out:
 - my personal website [milanrother.com](https://milanrother.com) 
 - the PathSim ecosystem at [pathsim.org](https://pathsim.org) for dynamical system modeling
-- a side project RapidPassives [rapidpassives.org](https://rapidpassives.org) for RFIC passives
+- RapidPassives [rapidpassives.org](https://rapidpassives.org) for RFIC design automation
 - our community effort PySimHub [pysimhub.io](https://pysimhub.io) to bring the Python simulation and modeling community closer together
